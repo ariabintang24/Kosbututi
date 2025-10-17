@@ -1,0 +1,13 @@
+/* Import Poppins (CDN cepat) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Override font Filament */
+:root {
+  --font-family: 'Poppins', ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+/* Pastikan hanya panel Filament yang terdampak */
+.fi-body { font-family: var(--font-family) !important; }
+
+/* (opsional) jaga-jaga */
+body { font-family: var(--font-family) !important; }
